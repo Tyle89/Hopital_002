@@ -41,3 +41,47 @@ C:\Users\samue\Desktop\ToutIci\2_Ecole\5 - Développeur Web\Année 2\Workshop\Ho
 C:\Users\samue\Desktop\ToutIci\2_Ecole\5 - Développeur Web\Année 2\Workshop\Hosto\hopital_workshop_complete_front_api\API\obj\Debug\net10.0\HopitalAPI.pdb
 C:\Users\samue\Desktop\ToutIci\2_Ecole\5 - Développeur Web\Année 2\Workshop\Hosto\hopital_workshop_complete_front_api\API\obj\Debug\net10.0\HopitalAPI.genruntimeconfig.cache
 C:\Users\samue\Desktop\ToutIci\2_Ecole\5 - Développeur Web\Année 2\Workshop\Hosto\hopital_workshop_complete_front_api\API\obj\Debug\net10.0\ref\HopitalAPI.dll
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\appsettings.json
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\HopitalAPI.staticwebassets.runtime.json
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\HopitalAPI.staticwebassets.endpoints.json
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\HopitalAPI.exe
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\HopitalAPI.deps.json
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\HopitalAPI.runtimeconfig.json
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\HopitalAPI.dll
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\HopitalAPI.pdb
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\Scalar.AspNetCore.dll
+C:\Users\Maxty\Documents\Hopital_002\API\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\HopitalAPI.csproj.AssemblyReference.cache
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\HopitalAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\HopitalAPI.AssemblyInfoInputs.cache
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\HopitalAPI.AssemblyInfo.cs
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\HopitalAPI.csproj.CoreCompileInputs.cache
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\HopitalAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\HopitalAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\HopitalAPI.sourcelink.json
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\scopedcss\bundle\HopitalAPI.styles.css
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\HopitalAPI.csproj.Up2Date
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\HopitalAPI.dll
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\refint\HopitalAPI.dll
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\HopitalAPI.pdb
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\HopitalAPI.genruntimeconfig.cache
+C:\Users\Maxty\Documents\Hopital_002\API\obj\Debug\net10.0\ref\HopitalAPI.dll

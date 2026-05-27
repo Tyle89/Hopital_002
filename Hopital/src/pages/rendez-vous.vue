@@ -80,9 +80,41 @@ async function submitAppointment() {
 </script>
 
 <style scoped>
-.page-bg { background: #f9f6f0; min-height: calc(100vh - 64px); }
-.hero, .form-card { background: white; border: 1px solid #dde8dc; border-radius: 28px; padding: 34px; }
-.kicker { color: #52b788; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; }
-h1 { color: #1a2e23; max-width: 760px; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.1; margin: 10px 0; }
-p { color: #4a7260; line-height: 1.7; }
+.page-bg {
+  background: #f9f6f0;
+  min-height: calc(100vh - 64px);
+}
+
+.hero,
+.form-card {
+  background: white;
+  border: 1.5px solid #2d2e2d;
+  border-radius: 28px;
+  padding: 34px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.09);
+}
+.form-card {
+  background: #69685e;          
+  box-shadow: 0 15px 40px rgba(45, 46, 45, 0.1);
+}
+
+.kicker {
+  color: #52b788;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+h1 {
+  color: #1a2e23;
+  max-width: 760px;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.1;
+  margin: 10px 0;
+}
+
+p {
+  color: #4a7260;
+  line-height: 1.7;
+}
 </style>

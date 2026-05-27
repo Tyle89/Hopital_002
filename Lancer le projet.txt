@@ -5,4 +5,3 @@ npm run dev
 
 2ème terminal (à laisser ouvert)
 cd API
-dotnet run --project .\HopitalAPI.csproj
